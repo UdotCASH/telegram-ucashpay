@@ -1,0 +1,11 @@
+{
+  "name": "telegram-ucashpay",
+  "version": "0.1.0",
+  "description": "A Telegram bot that creates U.CASH Pay checkout links (crypto + cards). Non-custodial.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "keywords": ["telegram", "bot", "ucash", "u.cash", "payments", "crypto", "bitcoin"],
+  "dependencies": { "telegraf": "^4.15.0" },
+  "engines": { "node": ">=14" },
+  "license": "MIT"
+}
